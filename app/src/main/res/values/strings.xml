@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KJSEA Revision</string>
+    <string name="app_tagline">Grade 9 Past Papers &amp; Marking Schemes</string>
+    <string name="disclaimer_text">KJSEA Revision is an independent educational application intended to help learners access revision materials. It is not affiliated with, endorsed by, or officially connected to the Kenya National Examinations Council (KNEC) or the Ministry of Education.</string>
+    <string name="privacy_policy_summary">KJSEA Revision does not require an account and does not collect learner identity or education records. Bookmarks, reading history, and downloaded PDFs stay on your device. Local search queries are never sent to any server. When advertising is enabled in supported builds, Google AdMob and the Google User Messaging Platform (UMP) handle child-directed, age-appropriate consent and ad serving outside the PDF reading canvas.</string>
+</resources>
